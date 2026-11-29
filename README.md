@@ -1,2 +1,2 @@
 # IS-PRACTICAS
-Hola mi gente
+Hola gente :)
